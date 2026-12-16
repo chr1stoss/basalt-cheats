@@ -60,6 +60,7 @@ return [
     'nav.practice21_news' => 'PR21 News',
     'nav.practice22_user_profile' => 'PR22 User Profile',
     'nav.practice23_local_storage' => 'PR23 localStorage',
+    'nav.practice24_localstorage_filter' => 'PR24 localStorage Filter',
 
     'practice16_rbac.lead' => 'Node.js + Express: admin/user roles, requireAdmin middleware, admin panel, safe deletion.',
     'practice17_portfolio.lead' => 'Portfolio about yourself creating using stack PHP/CSS/JS',
@@ -116,7 +117,9 @@ return [
     'nav.practice8_landing_positivus' => 'PR8 Landing Positivus',
     'nav.practice9_catalog' => 'PR9 Catalog',
     'nav.practice10_native_shop' => 'PR10 Native Shop',
-    'nav.practice11_vue3_counter' => 'ПР11 Vue3 Counter',
+    'nav.practice11_vue3_counter' => 'PR11 Vue3 Counter',
+    'nav.practice12_vue3_todo' => 'PR12 Vue3 ToDo',
+    'nav.practice13_vue3_store' => 'PR13 Vue 3 Store',
 
     'lang.ru' => 'RU',
     'lang.en' => 'EN',

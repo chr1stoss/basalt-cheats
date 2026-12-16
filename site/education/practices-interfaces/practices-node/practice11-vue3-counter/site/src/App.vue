@@ -11,6 +11,12 @@ let resetTimer = null
 function addOne() {
   count.value++
 }
+function minOne() {
+  count.value--
+}
+function addTen() {
+  count.value = count.value + 10;
+}
 
 // Функция, которая запускает таймер при наведении
 function startResetTimer() {
@@ -40,10 +46,18 @@ function cancelResetTimer() {
     <h1 class="score" @mouseenter="startResetTimer" @mouseleave="cancelResetTimer">
       {{ count }}
     </h1>
-    
-    <button @click="addOne">
-      Кликай сюда (+1)
-    </button>
+
+    <div class="button-row">
+      <button @click="addOne">
+        Кликай сюда (+1)
+      </button>
+      <button @click="minOne">
+        Кликай сюда (-1)
+      </button>
+      <button class="button-ten" @click="addTen">
+        Кликай сюда (+10)
+      </button>
+    </div>
   </div>
 </template>
 
@@ -80,6 +94,25 @@ button {
   border-radius: 8px;
   cursor: pointer;
   box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.button-ten {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  padding: 15px 30px;
+  font-size: 20px;
+  background-color: #2ed573;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 20px;
 }
 
 button:active {

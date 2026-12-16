@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c2c">
+  <meta name="description" content="Список заказов, извлечённых из localStorage.">
+  <title>Практика 24 — Список заказов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/target.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">JS</span><span>ORDER<span class="brand-light">LAB</span></span></a>
+      <span class="topbar-note">LOCAL STORAGE <b>/ READ</b></span>
+      <a class="top-link" href="index.html"><span aria-hidden="true">←</span> К исходному массиву</a>
+    </header>
+    <main class="target-main">
+      <section class="target-heading">
+        <p class="eyebrow"><span></span> 02 / STORED RECORDS</p>
+        <h1>Список<br><em>заказов.</em></h1>
+        <p class="intro-copy">Эти данные прочитаны из <code>localStorage</code>. Исходный файл <code>orders.js</code> на этой странице не подключается.</p>
+        <div class="target-controls">
+          <label class="search-field"><span class="sr-only">Поиск по заказам</span><span aria-hidden="true">⌕</span><input id="order-search" type="search" placeholder="Поиск по номеру или покупателю"></label>
+          <span class="result-count" id="result-count">0 заказов</span>
+        </div>
+      </section>
+      <section id="orders-list" class="orders-list" aria-live="polite"><div class="empty-state">Читаем данные из браузерного хранилища…</div></section>
+    </main>
+    <footer class="footer"><span>JAVASCRIPT / STORAGE</span><span>Практика №24 · Данные из localStorage</span></footer>
+  </div>
+</body>
+</html>

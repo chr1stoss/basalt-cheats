@@ -15,7 +15,7 @@ let personnel = [
             experience_total: 15.0, 
             experience_college: 10.0, 
             email: 'kevin.minion@mail.ru',
-            img: 'assets/img/img1.jpg' 
+            img: 'assets/img/img1.jpg'
         }
     },
     {
@@ -34,7 +34,7 @@ let personnel = [
             experience_total: 8.5, 
             experience_college: 5.2, 
             email: 'stuart_banana@mail.ru',
-            img: 'assets/img/img2.jpg' 
+            img: 'assets/img/img2.jpg'
         }
     },
     {
@@ -53,7 +53,7 @@ let personnel = [
             experience_total: 6.0, 
             experience_college: 3.0, 
             email: 'bob_king@mail.ru',
-            img: 'assets/img/img3.jpg' 
+            img: 'assets/img/img3.jpg'
         }
     },		
     {
@@ -72,7 +72,7 @@ let personnel = [
             experience_total: 11.2, 
             experience_college: 7.4, 
             email: 'dave_minion@mail.ru',
-            img: 'assets/img/img4.jpg' 
+            img: 'assets/img/img4.jpg'
         }
     },
     {
@@ -91,7 +91,7 @@ let personnel = [
             experience_total: 14.3, 
             experience_college: 9.1, 
             email: 'mel_boss@mail.ru',
-            img: 'assets/img/img5.jpg' 
+            img: 'assets/img/img5.jpg'
         }
     }				
 ];

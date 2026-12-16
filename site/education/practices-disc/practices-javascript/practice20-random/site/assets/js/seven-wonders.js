@@ -11,11 +11,11 @@ let sevenWonders = [
 		`,
 		images: [
 			{ 
-				src:"../img/pyramid-of-cheops/pyramid-of-cheops-1.jpg",
+				src:"assets/img/pyramid-of-cheops/pyramid-of-cheops-1.jpg",
 				title:"Пирамида Хеопса-1"
 			},
 			{
-				src:"../img/pyramid-of-cheops/pyramid-of-cheops-2.jpg",
+				src:"assets/img/pyramid-of-cheops/pyramid-of-cheops-2.jpg",
 				title:"Пирамида Хеопса-2"
 			}
 		],	 
@@ -34,11 +34,11 @@ let sevenWonders = [
 		`,
 		images: [
 			{
-				src:"../img/hanging-gardens/hanging-gardens-1.jpg",
+				src:"assets/img/hanging-gardens/hanging-gardens-1.jpg",
 				title:"Висячие сады Семирамиды-1"
 			},
 			{
-				src:"../img/hanging-gardens/hanging-gardens-2.jpg",
+				src:"assets/img/hanging-gardens/hanging-gardens-2.jpg",
 				title:"Висячие сады Семирамиды-2"
 			} 
 		], 
@@ -56,11 +56,11 @@ let sevenWonders = [
 		`,
 		images: [
 			{
-				src:"../img/zeus-statue/zeus-statue-1.jpg",
+				src:"assets/img/zeus-statue/zeus-statue-1.jpg",
 				title:"Статуя Зевса в Олимпии-1"
 			},
 			{
-				src:"../img/zeus-statue/zeus-statue-2.jpg",
+				src:"assets/img/zeus-statue/zeus-statue-2.jpg",
 				title:"Статуя Зевса в Олимпии-2"
 			}, 
 		], 
@@ -82,11 +82,11 @@ let sevenWonders = [
 		`,
 		images: [
 			{
-				src:"../img/temple-of-artemis/temple-of-artemis-1.jpg",
+				src:"assets/img/temple-of-artemis/temple-of-artemis-1.jpg",
 				title:"Храм Артемиды в Эфесе-1"
 			},
 			{
-				src:"../img/temple-of-artemis/temple-of-artemis-2.jpg",
+				src:"assets/img/temple-of-artemis/temple-of-artemis-2.jpg",
 				title:"Храм Артемиды в Эфесе-2"
 			}
 		],
@@ -106,11 +106,11 @@ let sevenWonders = [
 		`,
 		images: [
 			{
-				src:"../img/mausoleum/mausoleum-1.jpg",
+				src:"assets/img/mausoleum/mausoleum-1.jpg",
 				title:"Мавзолей в Галикарнасе-1"
 			},
 			{
-				src:"../img/mausoleum/mausoleum-2.jpg",
+				src:"assets/img/mausoleum/mausoleum-2.jpg",
 				title:"Мавзолей в Галикарнасе-2"
 			}
 		],	 
@@ -134,11 +134,11 @@ let sevenWonders = [
 		`,
 		images: [
 			{
-				src:"../img/colossus/colossus-1.jpg",
+				src:"assets/img/colossus/colossus-1.jpg",
 				title:"Колосс Родосский-1"
 			},
 			{
-				src:"../img/colossus/colossus-2.jpg",
+				src:"assets/img/colossus/colossus-2.jpg",
 				title:"Колосс Родосский-2"	
 			}
 		],	 
@@ -163,11 +163,11 @@ let sevenWonders = [
 		`,
 		images: [
 			{
-				src:"../img/beacon/beacon-1.jpg",
+				src:"assets/img/beacon/beacon-1.jpg",
 				title:"Александрийский маяк-1" 
 			},
 			{
-				src:"../img/beacon/beacon-2.jpg",	
+				src:"assets/img/beacon/beacon-2.jpg",	
 				title:"Александрийский маяк-2"
 			}
 		], 

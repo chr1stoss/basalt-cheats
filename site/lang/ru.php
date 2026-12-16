@@ -60,6 +60,7 @@ return [
     'nav.practice21_news' => 'ПР21 Новости',
     'nav.practice22_user_profile' => 'PR22 Профиль Пользователя',
     'nav.practice23_local_storage' => 'PR23 localStorage',
+    'nav.practice24_localstorage_filter' => 'ПР24 localStorage — фильтр заказов',
 
     'practice16_rbac.lead' => 'Node.js + Express: роли admin/user, middleware requireAdmin, админ-панель и безопасное удаление.',
     'practice17_portfolio.lead' => 'Создание портфолио о себе, используя стек HTML/CSS/JS',
@@ -117,6 +118,8 @@ return [
     'nav.practice9_catalog' => 'ПР9 Каталог',
     'nav.practice10_native_shop' => 'ПР10 Нативный Магазин',
     'nav.practice11_vue3_counter' => 'ПР11 Vue3 Счетчик',
+    'nav.practice12_vue3_todo' => 'ПР12 Vue3 ToDo',
+    'nav.practice13_vue3_store' => 'ПР13 Vue 3 — магазин',
 
     'lang.ru' => 'RU',
     'lang.en' => 'EN',

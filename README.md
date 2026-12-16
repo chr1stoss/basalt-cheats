@@ -24,8 +24,8 @@
 | БД | Назначение | Config |
 |----|------------|--------|
 | `basalt_cheats` | Каталог, заказы, контент | `database.php` |
-| `db_sweetty` | iframe Sweetty 7.9 / 7.10 | `database_sweetty.php` |
-| `basalt_practice13` | Музыкальный каталог ПР13 | `database_practice13.php` |
+| `db_sweetty` | iframe Sweetty 7.9 / 7.10 (DISC legacy) | `database_sweetty.php` |
+| `basalt_practice13` | Музыкальный каталог ПР-13 (DISC legacy) | `database_practice13.php` |
 | `wp_lab` | Отдельная установка WordPress для практик WP1–WP5 | `wp-config.php` (вне репо) |
 
 ### Практики (меню «⋯»)
@@ -34,7 +34,7 @@
 
 |Discipline|Practice number|Short name|Path|
 |---|---|---|---|
-|DISC (legacy)|ПР-8|iframe|`site/education/practices-disc-legacy/practice8-iframe/`site/*`|
+|DISC (legacy)|ПР-8|iframe|`site/education/practices-disc-legacy/practice8-iframe/site/*`|
 |DISC (legacy)|ПР-10|sweetty|`site/education/practices-disc-legacy/practice10-sweetty/site/*`|
 |DISC (legacy)|ПР-11|victory day|`site/education/practices-disc-legacy/practice11-victory/site/*`|
 |DISC (legacy)|ПР-12|async|`site/education/practices-disc-legacy/practice12-async/site/*`|
@@ -43,12 +43,13 @@
 |DISC|ПР-15|auth|`site/education/practices-disc/practices-express/practice15-auth/site/*`|
 |DISC|ПР-16|rbac|`site/education/practices-disc/practices-express/practice16-rbac/site/*`|
 |DISC|ПР-17|portfolio|`site/education/practices-disc/practices-none-sort/practice17-portfolio/site/*`|
-|DISC|ПР-18|dom-gateways|`site/education/practices-disc/practices-javascript/practice18-gateways/site/*`|
+|DISC|ПР-18|DOM gateways|`site/education/practices-disc/practices-express/practice18-gateways/site/*`|
 |DISC|ПР-19|checkouts|`site/education/practices-disc/practices-javascript/practice19-checkouts/site/*`|
 |DISC|ПР-20|random|`site/education/practices-disc/practices-javascript/practice20-random/site/*`|
 |DISC|ПР-21|news|`site/education/practices-disc/practices-javascript/practice21-news/site/*`|
 |DISC|ПР-22|user profile|`site/education/practices-disc/practices-javascript/practice22-user-profile/site/*`|
 |DISC|ПР-23|user localStorage|`site/education/practices-disc/practices-javascript/practice23-local-storage/site/*`|
+|DISC|ПР-24|localStorage filter|`site/education/practices-disc/practices-javascript/practice24-localstorage-filter/site/*`|
 |INTERFACES (WP)|WP-1|beginning|`site/education/practices-interfaces/practices-wordpress/practice-wp1.php`|
 |INTERFACES (WP)|WP-2|landing|`site/education/practices-interfaces/practices-wordpress/practice-wp2.php`|
 |INTERFACES (WP)|WP-3|woocommerce|`site/education/practices-interfaces/practices-wordpress/practice-wp3.php`|
@@ -59,7 +60,9 @@
 |INTERFACES (layout)|ПР-8|positivus landing|`site/education/practices-interfaces/practices-layout/practice8-landing-positivus/site/*`|
 |INTERFACES (layout)|ПР-9|catalog|`site/education/practices-interfaces/practices-layout/practice9-catalog/site/*`|
 |INTERFACES (layout)|ПР-10|native shop|`site/education/practices-interfaces/practices-layout/practice10-native-shop/site/*`|
-|INTERFACES (layout)|ПР-11|node.js vue3 counter|`site/education/practices-interfaces/practices-node/practice11-vue3-counter/site/*`|
+|INTERFACES (Node.js)|ПР-11|Vue 3 counter|`site/education/practices-interfaces/practices-node/practice11-vue3-counter/site/*`|
+|INTERFACES (Node.js)|ПР-12|Vue 3 ToDo|`site/education/practices-interfaces/practices-node/practice12-vue3-todo/site/*`|
+|INTERFACES (Node.js)|ПР-13|Vue 3 store|`site/education/practices-interfaces/practices-node/practice13-vue3-store/site/*`|
 
 ```text
 Со средой Basalt Cheats решения практик совместимы благодаря файлам-коннекторам:
@@ -71,7 +74,7 @@
   3. Создают на уже готовой трафаретной странице frame-блок, в который через asset(); передется site/index.php (или .html) самого решения практики
   4. Прогрузка frame с решением
 
-Примечание 1: Это работает со всеми группами решений, включая Node.js Express и Wordpress
+Примечание 1: Это работает со всеми группами решений, включая Node.js / Vue 3 и Wordpress. Для Node.js / Vue 3 Vite-сервер нужно запускать отдельно на порту, указанном в коннекторе.
 Примечание 2: Коннектор не сделан только для legacy 8 практики и более ранних которые являются частью среды Basalt Cheats (например работа с БД из legacy 10 db была встроена в основу через ключевые файлы: site/index.html, site/connect.php и site/config/database.php)
 Примечание 3: WordPress для WP1–WP5 разворачивается отдельно: `c:\xampp\htdocs\wp-lab\`, БД `wp_lab` (создать вручную), дочерняя тема `my-child-theme`.
 ```
@@ -159,6 +162,11 @@ CREATE DATABASE wp_lab CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 
 ---
 
+### Новые практики (ПР-24 и ПР-13)
+
+- ПР-24 (DISC): откройте `site/education/practices-disc/practices-javascript/practice24-localstorage-filter/site/index.html` или коннектор в меню практик. Это статический сайт; `target.html` читает записи из `localStorage`.
+- ПР-13 (INTERFACES): в `site/education/practices-interfaces/practices-node/practice13-vue3-store/site/` выполните `npm install` и `npm run dev`. Vite использует порт `5175`, на который ссылается `practice-connector.php`.
+
 ## Commands
 
 ```bash
@@ -171,7 +179,7 @@ make lint
 
 ## Project layout
 
-```
+```text
 basalt-cheats/
 ├── site/
 │   ├── assets/
@@ -179,47 +187,50 @@ basalt-cheats/
 │   ├── actions/
 │   ├── config/
 │   ├── database/
-│   └── education
+│   └── education/
 │       ├── practices-disc/                             # РКИС (3 курс)
 │       │   ├── practices-express/
 │       │   │   ├── practice14-requests/
 │       │   │   ├── practice15-auth/
 │       │   │   ├── practice16-rbac/
-│       │   │   ├── practice18-gateways/
-│       │   ├── practices-none-sort/                    # Портфолио
-│       │   │   └── practice18-portfolio/
-│       │   └── practices-javacript/
+│       │   │   └── practice18-gateways/
+│       │   ├── practices-none-sort/
+│       │   │   └── practice17-portfolio/
+│       │   └── practices-javascript/
 │       │       ├── practice19-checkouts/
 │       │       ├── practice20-random/
 │       │       ├── practice21-news/
-│       │       ├── practice21-user-profile/
-│       │       └── practice22-local-storage/
-│       ├── practices-disc-legacy/                      # РКИС (2 курс)
+│       │       ├── practice22-user-profile/
+│       │       ├── practice23-local-storage/
+│       │       └── practice24-localstorage-filter/
+│       ├── practices-disc-legacy/                      # РКИС (2 курс; legacy)
 │       │   ├── practice8-iframe/
 │       │   ├── practice10-sweetty/
-│       │   │   ├── part-1/                             # ex. Sweetty 7.9
-│       │   │   └── part-2/                             # ex. Sweetty 7.10
+│       │   │   ├── part-1/
+│       │   │   └── part-2/
 │       │   ├── practice11-victory/
-│       │   │   ├── part-1/                             # День победы
-│       │   │   └── part-2/                             # День победы (города-герои)
+│       │   │   ├── part-1/
+│       │   │   └── part-2/
 │       │   ├── practice12-async/
 │       │   └── practice13-music/
 │       └── practices-interfaces/                       # ПиРИП (3 курс)
 │           ├── practices-layout/
 │           │   ├── practice6-landing/
-│           │   │   ├── part-1/                         # Верстка
-│           │   │   └── part-2/                         # Добавление кинетики
-│           │   ├── practice7-landing-layout/      
-│           │   ├── practice8-landing-positivus/        
-│           │   ├── practice9-catalog/        
-│           │   └── practice10-native-shop/        
-│           ├── practices-wordpress/                    # Wordpress 1-5
-│           └── practices-node/				# Node.js Vue3
-│               └── practice11-vue3-counter/
+│           │   │   ├── part-1/
+│           │   │   └── part-2/
+│           │   ├── practice7-landing-layout/
+│           │   ├── practice8-landing-positivus/
+│           │   ├── practice9-catalog/
+│           │   └── practice10-native-shop/
+│           ├── practices-wordpress/                    # WordPress 1–5
+│           └── practices-node/                         # Node.js / Vue 3
+│               ├── practice11-vue3-counter/
+│               ├── practice12-vue3-todo/
+│               └── practice13-vue3-store/
 ├── wp_lab/
 │   └── wp-content/
 │       └── themes/
-│           └── my-child-theme/                         # Тема для Landing pages
+│           └── my-child-theme/
 │               ├── functions.php
 │               └── style.css
 ├── .dockerignore

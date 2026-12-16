@@ -173,6 +173,7 @@ $bodyClass = trim((string) ($bodyClass ?? ''));
 				    <a href="<?= h(asset('education/practices-disc/practices-javascript/practice21-news/practice-connector.php')) ?>"><?= h(__('nav.practice21_news')) ?></a>
 				    <a href="<?= h(asset('education/practices-disc/practices-javascript/practice22-user-profile/practice-connector.php')) ?>"><?= h(__('nav.practice22_user_profile')) ?></a>
 				    <a href="<?= h(asset('education/practices-disc/practices-javascript/practice23-local-storage/practice-connector.php')) ?>"><?= h(__('nav.practice23_local_storage')) ?></a>
+				    <a href="<?= h(asset('education/practices-disc/practices-javascript/practice24-localstorage-filter/practice-connector.php')) ?>"><?= h(__('nav.practice24_localstorage_filter')) ?></a>
                                 </div>
                             </div>
                             <div class="nav-group">
@@ -205,7 +206,9 @@ $bodyClass = trim((string) ($bodyClass ?? ''));
                                     <span class="nav-group-title"><?= h(__('nav.group_node')) ?></span>
                                 </div>
                                 <div class="drawer-grid nav-secondary-links">
-                                    <a href="<?= h(asset('education\practices-interfaces\practices-node\practice11-vue3-counter/practice-connector.php')) ?>"><?= h(__('nav.practice11_vue3_counter')) ?></a>
+                                    <a href="<?= h(asset('education/practices-interfaces/practices-node/practice11-vue3-counter/practice-connector.php')) ?>"><?= h(__('nav.practice11_vue3_counter')) ?></a>
+                                    <a href="<?= h(asset('education/practices-interfaces/practices-node/practice12-vue3-todo/practice-connector.php')) ?>"><?= h(__('nav.practice12_vue3_todo')) ?></a>
+                                    <a href="<?= h(asset('education/practices-interfaces/practices-node/practice13-vue3-store/practice-connector.php')) ?>"><?= h(__('nav.practice13_vue3_store')) ?></a>
                                 </div>
                             </div>
                         </div>
